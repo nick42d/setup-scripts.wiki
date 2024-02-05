@@ -1,6 +1,6 @@
 Welcome to the setup-scripts wiki!
-` Warning: Not yet git cloned
-# Apps
+`Warning: Not yet git cloned`
+`# Apps
 helix
 fish
 fisher
