@@ -2,6 +2,8 @@ Welcome to the setup-scripts wiki!
 * hyprland
 * waybar
 * fuzzel
+* sddm (if not using gnome)
+* eos-sddm-theme (if not using gnome)
 `Warning: Not yet git cloned`
 `# Apps`
 `helix`
