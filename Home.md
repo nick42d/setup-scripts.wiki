@@ -1,9 +1,17 @@
 Welcome to the setup-scripts wiki!
 * hyprland
+* hyprpaper
 * waybar
 * fuzzel
 * sddm (if not using gnome)
 * eos-sddm-theme (if not using gnome)
+* tuxedo drivers may need to be forked
+* Add github ssh key
+* need script for dotfiles overwrite to current dir (init then add remote)
+* set git config globals (can script) `git config --global user.email "nickdowsett42@gmail.com"` `git config --global user.name "Nick Dowsett"`
+* nerd fonts: symbols, jetbrainsmono
+* blueberry
+* endeavouros theming stuff
 `Warning: Not yet git cloned`
 `# Apps`
 `helix`
@@ -12,7 +20,7 @@ Welcome to the setup-scripts wiki!
 `google-chrome`
 `kitty`
 `broot`
-`nerd-fonts-git`
+
 `# paru?`
 `# Laptop setup`
 `# Enable bluetooth and start it`
