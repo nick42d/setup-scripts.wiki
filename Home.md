@@ -1,5 +1,5 @@
 Welcome to the setup-scripts wiki!
-# Warning: Not yet git cloned
+` Warning: Not yet git cloned
 # Apps
 helix
 fish
@@ -20,6 +20,4 @@ yay -Syu tuxedo-control-center-bin
 # note - need to delete _tide_init.fish
 fisher install IlanCosman/tide@v6
 # tide config doesn't seem to work.
-# tide config can be run as a single command so maybe do that instead.
-
-
+# tide config can be run as a single command so maybe do that instead.`
