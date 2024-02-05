@@ -1,4 +1,7 @@
 Welcome to the setup-scripts wiki!
+* hyprland
+* waybar
+* fuzzel
 `Warning: Not yet git cloned`
 `# Apps`
 `helix`
